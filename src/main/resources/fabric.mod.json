@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "lmsb",
+	"version": "${version}",
+	"name": "Let Me Search, Bro",
+	"description": "Empty search tab debugger, otherwise useless mixin mod",
+	"authors": [
+		"Survivalblock"
+	],
+	"contact": {
+		"homepage": "https://github.com/ekulxam/lmsb",
+		"sources": "https://github.com/ekulxam/lmsb"
+	},
+	"license": "MIT",
+	"icon": "assets/lmsb/icon.png",
+	"environment": "client",
+	"entrypoints": {
+	},
+	"mixins": [
+		"lmsb.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
