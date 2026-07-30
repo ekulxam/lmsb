@@ -3,16 +3,15 @@
   "package": "survivalblock.lmsb.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
-    "ExampleMixin"
+  ],
+  "client": [
+    "client.CreativeModeInventoryScreenMixin",
+    "client.SessionSearchTreesMixin"
   ],
   "injectors": {
     "defaultRequire": 1
   },
   "overwrites": {
     "requireAnnotations": true
-  },
-  "client": [
-    "client.CreativeModeInventoryScreenMixin",
-    "client.SessionSearchTreesMixin"
-  ]
+  }
 }
